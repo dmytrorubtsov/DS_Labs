@@ -1,0 +1,9 @@
+group,question,similarity,top_doc
+relevant,How should passwords be stored securely?,0.7781758904457092,password-storage
+relevant,What cookie attributes should session cookies have?,0.7231845855712891,session-management
+relevant,How can parameterized queries prevent SQL injection?,0.7455425262451172,sql-injection
+relevant,Як запобігти XSS при виведенні даних у HTML?,0.672152042388916,xss-prevention
+relevant,How can an LLM application defend against prompt injection?,0.7189590334892273,llm-prompt-injection
+unrelated,Як зварити борщ?,0.41754472255706787,password-storage
+unrelated,What causes the phases of the Moon?,0.3733816146850586,llm-prompt-injection
+unrelated,How do I care for an indoor cactus?,0.4192434549331665,llm-prompt-injection

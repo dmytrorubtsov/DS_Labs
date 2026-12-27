@@ -1,0 +1,9 @@
+file,h2,sections,links,images,html
+authentication.md,7,1,50,0,0
+password-storage.md,5,1,35,0,0
+session-management.md,12,2,60,1,0
+sql-injection.md,5,1,14,0,0
+xss-prevention.md,8,2,29,0,0
+input-validation.md,4,1,40,0,0
+logging.md,5,1,18,1,0
+llm-prompt-injection.md,9,1,55,0,0
